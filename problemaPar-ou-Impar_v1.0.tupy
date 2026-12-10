@@ -1,0 +1,13 @@
+#Declaração de variáveis
+inteiro num1, num2
+
+#Entrada
+ler(num1, num2)
+
+#Saída
+se (num1 mod 2 = 0) e (num2 mod 2 = 0):
+    escrever("Ambos",num1,"e",num2,"são pares")
+senao se (num1 mod 2 != 0) e (num2 mod 2 != 0):
+    escrever("Ambos",num1,"e",num2,"são ímpares")
+senao:
+    escrever("Ambos",num1,"e",num2,"são diferentes")

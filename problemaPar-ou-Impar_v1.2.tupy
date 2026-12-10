@@ -1,0 +1,17 @@
+#Declaração de variáveis
+inteiro num1, num2
+
+#Entrada
+ler(num1, num2)
+
+#Saída
+enquanto (num1 <= 0) ou (num2 <= 0):
+    escrever("Inválido! Digite apenas números inteiros positivos.")
+    ler(num1, num2)
+    
+se (num1 mod 2 = 0) e (num2 mod 2 = 0):
+    escrever("Ambos os números:",num1,"e",num2,"são pares")
+senao se (num1 mod 2 != 0) e (num2 mod 2 != 0):
+    escrever("Ambos os números:",num1,"e",num2,"são ímpares")
+senao:
+    escrever("Os números:",num1,"e",num2,"têm paridades diferentes")
